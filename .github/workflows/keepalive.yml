@@ -2,7 +2,7 @@ name: Keep Render awake
 
 on:
   schedule:
-    - cron: "*/2 * * * *"   # ogni 2 minuti (UTC)
+    - cron: "*/5 * * * *"   # ogni 5 minuti (UTC)
   workflow_dispatch:         # puoi lanciarlo anche a mano
 
 jobs:
